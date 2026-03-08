@@ -1,0 +1,4 @@
+click>=8.1
+questionary>=2.0
+rich>=13.0
+requests>=2.31
